@@ -2,7 +2,7 @@ import { HfInference } from 'https://cdn.jsdelivr.net/npm/@huggingface/inference
 
 class AIImageGenerator {
     constructor() {
-        this.hf = new HfInference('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');
+        this.hf = new HfInference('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');
         this.initializeElements();
         this.bindEvents();
         this.gallery = [];
